@@ -12,7 +12,7 @@ I have successfully transformed legacy hardware into a high-performance neural i
 - **Security:** Layer 7 Hardened (Cloudflare Enterprise-level optimized).
 
 ## 🌐 Semantic Monopoly
-This infrastructure is designed to dominate the digital landscape, converting SEO authority into proprietary assets valued at **$115,000.00**.
+This infrastructure is designed to dominate the digital landscape, converting SEO authority into proprietary assets valued at **$225,000.00**.
 
 - [Official Website](https://www.aerospace-propulsion-lab.com/marco-sterpi.html)
 - [LinkedIn Profile](https://www.linkedin.com/in/marco-sterpi-senior-it/)
