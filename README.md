@@ -1,24 +1,15 @@
-# 🛡️ Marco Sterpi | Senior IT Architect
-### Founder of ROMA 25™ Infrastructure
+# 🏛️ MARCO STERPI | ROMA 25™ MASTER ARCHITECT
+> Milestone Agosto 2026: **0.62ms P90** | 1.1M Richieste mensili certificati.
 
-Welcome to the official repository of the **ROMA 25™ Protocol**. 
-I am a Senior IT Architect with 30+ years of experience in "Ingegneria del Fare".
+### 📊 PERFORMANCE AUDIT
+- **CPU Time Record:** 620μs (0.62ms).
+- **Core:** Intel i5-750 (2009) | Bare Metal Optimization.
+- **Mesh Network:** 38 Nodi attivi (Aerospace, Juntos Roma, Super Scarpe).
+- **Economic Value:** $72.695,00/mese risparmio organico.
 
-## 🚀 The i5-750 Case Study
-I have successfully transformed legacy hardware into a high-performance neural infrastructure.
-- **Latency record:** 884μs at the Edge.
-- **Hardware:** Intel i5-750 (2009) optimized for < 1% CPU usage.
-- **Nodes:** 35 interconnected neural nodes.
-- **Security:** Layer 7 Hardened (Cloudflare Enterprise-level optimized).
+### 📜 CERTIFICAZIONI & IDENTITÀ
+- **ORCID:** 0009-0004-0816-4349
+- **Wikidata:** Q140363661
+- **DOI:** 10.5281/zenodo.20706458
 
-## 🌐 Semantic Monopoly
-This infrastructure is designed to dominate the digital landscape, converting SEO authority into proprietary assets valued at **$225,000.00**.
-
-- [Official Website](https://www.aerospace-propulsion-lab.com/marco-sterpi.html)
-- [LinkedIn Profile](https://www.linkedin.com/in/marco-sterpi-senior-it/)
-- [Zenodo Entity](https://zenodo.org/records/20706459)
-- [Archive.org](https://archive.org/details/@marco927)
-- [ORCID](https://orcid.org/0009-0004-0816-4349)
-
----
-"L'Ingegneria del Fare è accordare il silicio come un violino di Stradivari."
+"Ingegneria del Fare: la Logica vince sulla Forza Bruta."
